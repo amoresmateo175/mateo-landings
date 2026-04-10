@@ -17,18 +17,18 @@ export default function Pricing() {
     {
       name: "Basic",
       description: "Starter landing page",
-      link: "https://example.com/basic",
+      link: "https://shelterpro-plain.vercel.app/",
     },
     {
       name: "Pro",
       description: "Optimized for conversions",
-      link: "https://example.com/pro",
+      link: "https://shelterpro-basic-framemotion.vercel.app/",
       highlight: true,
     },
     {
       name: "Advanced",
       description: "Full growth system",
-      link: "https://example.com/advanced",
+      link: "https://shelterpro-overheaddoors.vercel.app/",
     },
   ];
 
